@@ -1,9 +1,7 @@
-var a = 42;
-var b = 41; 
-var c = "a";
+/* 
+hello hello
+this is a 
+test
+*/
 
-print a-b;
-print a-c;
-
-print -5 - 2;
-print 9 - (3+2);
+print 123;
