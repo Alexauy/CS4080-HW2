@@ -1,0 +1,9 @@
+var a = 42;
+var b = 41; 
+var c = "a";
+
+print a-b;
+print a-c;
+
+print -5 - 2;
+print 9 - (3+2);
